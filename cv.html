@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anmol Chauhan - Curriculum Vitae</title>
+    <style>
+      :root {
+        --bg: #f5f7fb;
+        --surface: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --line: #e2e8f0;
+        --accent: #2563eb;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        color: var(--text);
+        background: linear-gradient(135deg, #eff6ff 0%, var(--bg) 100%);
+        line-height: 1.55;
+      }
+
+      .cv {
+        width: min(980px, 92%);
+        margin: 1.6rem auto;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        overflow: hidden;
+        box-shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
+      }
+
+      .hero {
+        padding: 2rem 2rem 1.6rem;
+        background: linear-gradient(120deg, #0f172a 0%, #1d4ed8 100%);
+        color: #fff;
+      }
+
+      .hero h1 {
+        margin: 0;
+        font-size: 2rem;
+        letter-spacing: 0.02em;
+      }
+
+      .hero .role {
+        margin: 0.2rem 0 1rem;
+        font-weight: 600;
+        color: #dbeafe;
+      }
+
+      .hero .meta {
+        margin: 0;
+        font-size: 0.94rem;
+      }
+
+      .hero a {
+        color: #fff;
+      }
+
+      .content {
+        display: grid;
+        grid-template-columns: 1fr 1.9fr;
+      }
+
+      .left,
+      .right {
+        padding: 1.5rem;
+      }
+
+      .left {
+        background: #f8fafc;
+        border-right: 1px solid var(--line);
+      }
+
+      h2 {
+        margin: 0 0 0.75rem;
+        font-size: 1rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--accent);
+      }
+
+      h3 {
+        margin: 0 0 0.3rem;
+        font-size: 1rem;
+      }
+
+      section {
+        margin-bottom: 1.4rem;
+      }
+
+      p {
+        margin: 0 0 0.5rem;
+      }
+
+      ul {
+        margin: 0.4rem 0 0;
+        padding-left: 1.1rem;
+      }
+
+      li {
+        margin-bottom: 0.4rem;
+      }
+
+      .card {
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 0.85rem;
+        background: #fff;
+        margin-bottom: 0.8rem;
+      }
+
+      .timeline-item {
+        border-left: 3px solid #bfdbfe;
+        padding-left: 0.8rem;
+        margin-bottom: 1rem;
+      }
+
+      .muted {
+        color: var(--muted);
+      }
+
+      footer {
+        padding: 1rem 1.5rem 1.4rem;
+        border-top: 1px solid var(--line);
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      @media (max-width: 780px) {
+        .content {
+          grid-template-columns: 1fr;
+        }
+
+        .left {
+          border-right: none;
+          border-bottom: 1px solid var(--line);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <article class="cv">
+      <header class="hero">
+        <h1>Anmol Chauhan</h1>
+        <p class="role">Aspiring Frontend Developer</p>
+        <p class="meta">
+          Dehradun, India |
+          <a href="mailt0">anmol33p@gmail.com</a> |
+          <a href="tel:+918077536399">+91 8077536399</a> |
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a> |
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </p>
+      </header>
+
+      <main class="content">
+        <aside class="left">
+          <section aria-labelledby="skills">
+            <h2 id="skills">Skills</h2>
+            <div class="card">
+              <p><strong>Languages:</strong> HTML5, JavaScript (ES6), SQL</p>
+              <p><strong>Frontend:</strong> Semantic HTML, Responsive Layouts, Accessibility Basics</p>
+              <p><strong>Tools:</strong> Git, GitHub, VS Code, Chrome DevTools</p>
+              <p><strong>Soft Skills:</strong> Communication, Ownership, Teamwork</p>
+            </div>
+          </section>
+
+          <section aria-labelledby="education">
+            <h2 id="education">Education</h2>
+            <div class="card">
+              <h3>Bachelor Degree</h3>
+              <p class="muted">Graphic Era Hill University | 2021 - 2024</p>
+              <p><strong>CGPA:</strong> 8.3/10</p>
+              <p class="muted">Relevant: Data Structures, DBMS, Web Technologies</p>
+            </div>
+          </section>
+
+          <section aria-labelledby="certifications">
+            <h2 id="certifications">Certifications</h2>
+            <ul>
+              <li>Responsive Web Design - freeCodeCamp (2024)</li>
+              <li>JavaScript Essentials - Cisco Networking Academy (2024)</li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="languages">
+            <h2 id="languages">Languages</h2>
+            <ul>
+              <li>English - Professional Working Proficiency</li>
+              <li>Hindi - Native Proficiency</li>
+            </ul>
+          </section>
+        </aside>
+
+        <section class="right">
+          <section aria-labelledby="summary">
+            <h2 id="summary">Professional Summary</h2>
+            <p>
+              Curious and detail-focused web developer with hands-on experience
+              building small products. I enjoy turning rough ideas into clear
+              interfaces and improving usability through practical iteration.
+              Looking for an entry-level role where I can contribute from day one
+              and continue growing with modern frontend practices.
+            </p>
+          </section>
+
+          <section aria-labelledby="experience">
+            <h2 id="experience">Career History</h2>
+
+            <article class="timeline-item">
+              <h3>Frontend Intern</h3>
+              <p class="muted"><strong>BrightByte Solutions</strong> | Jan 2024 - Jun 2024</p>
+              <ul>
+                <li>Built and maintained static website sections for product pages.</li>
+                <li>Converted Figma wireframes into semantic, mobile-aware HTML layouts.</li>
+                <li>Improved readability and section flow through structured markup updates.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <h3>Freelance Web Developer (Part-time)</h3>
+              <p class="muted"><strong>Self-employed</strong> | Jul 2024 - Present</p>
+              <ul>
+                <li>Created business and portfolio pages for local clients.</li>
+                <li>Translated client requirements into clear section-based page structures.</li>
+                <li>Handled revisions quickly based on feedback and delivery deadlines.</li>
+              </ul>
+            </article>
+          </section>
+
+          <section aria-labelledby="projects">
+            <h2 id="projects">Selected Projects</h2>
+            <article class="card">
+              <h3>Changelog Component</h3>
+              <p>
+                Built a timeline-style changelog section to present updates in a
+                clear, scannable format with a strong focus on layout structure.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Portfolio Website</h3>
+              <p>
+                Developed a one-page portfolio with semantic sections for profile,
+                projects, and contact details.
+              </p>
+            </article>
+          </section>
+        </section>
+      </main>
+
+      <footer>References available on request.</footer>
+    </article>
+  </body>
+</html>
